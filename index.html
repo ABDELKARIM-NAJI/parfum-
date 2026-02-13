@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Parfum Karim — boutique en ligne de parfums. Découvrez notre sélection, nos nouveautés et contactez-nous facilement." />
+    <title>Parfum Karim — Boutique de parfums</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <a class="skip-link" href="#home">Aller au contenu</a>
+
+    <header class="site-header" data-header>
+        <div class="container header-inner">
+            <a class="brand" href="#home" aria-label="Parfum Karim, retour à l'accueil">
+                <span class="brand-mark" aria-hidden="true">PK</span>
+                <span class="brand-name">Parfum Karim</span>
+            </a>
+
+            <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false">
+                <span class="nav-toggle-lines" aria-hidden="true"></span>
+                <span class="sr-only">Ouvrir le menu</span>
+            </button>
+
+            <nav class="site-nav" id="site-nav" data-nav>
+                <a href="#home">Home</a>
+                <a href="#accueil">Accueil</a>
+                <a href="#produits">Produits</a>
+                <a href="#contact" class="nav-cta">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section 1: Home -->
+        <section class="section hero" id="home" aria-label="Home">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="eyebrow">Boutique e-commerce</p>
+                    <h1>Des parfums élégants, un service premium.</h1>
+                    <p class="lead">Découvrez une sélection soignée de fragrances pour tous les styles, avec livraison rapide et accompagnement client.</p>
+
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#produits">Découvrir les produits</a>
+                        <a class="btn btn-ghost" href="#contact">Demander conseil</a>
+                    </div>
+
+                    <div class="hero-metrics" role="list" aria-label="Points clés">
+                        <div class="metric" role="listitem">
+                            <span class="metric-value">24–48h</span>
+                            <span class="metric-label">Expédition</span>
+                        </div>
+                        <div class="metric" role="listitem">
+                            <span class="metric-value">Paiement</span>
+                            <span class="metric-label">Sécurisé</span>
+                        </div>
+                        <div class="metric" role="listitem">
+                            <span class="metric-value">Support</span>
+                            <span class="metric-label">7j/7</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-media" aria-hidden="true">
+                    <img src="src/landing%20page.webp" alt="" loading="eager" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Accueil -->
+        <section class="section" id="accueil" aria-label="Accueil">
+            <div class="container split">
+                <div class="split-media" aria-hidden="true">
+                    <img src="src/about 11.webp" width="150"  alt="" loading="lazy" />
+                </div>
+
+                <div class="split-content">
+                    <h2>Une expérience d’achat simple et professionnelle.</h2>
+                    <p class="muted">Nous mettons l’accent sur la qualité, la transparence et la satisfaction — du choix du parfum à la livraison.</p>
+
+                    <div class="feature-grid" role="list">
+                        <div class="feature" role="listitem">
+                            <h3>Qualité & authenticité</h3>
+                            <p class="muted">Sélection rigoureuse et descriptions claires pour choisir en confiance.</p>
+                        </div>
+                        <div class="feature" role="listitem">
+                            <h3>Livraison suivie</h3>
+                            <p class="muted">Envoi rapide avec suivi, emballage soigné et protection renforcée.</p>
+                        </div>
+                        <div class="feature" role="listitem">
+                            <h3>Conseil personnalisé</h3>
+                            <p class="muted">Dites-nous vos préférences, on vous aide à trouver la fragrance idéale.</p>
+                        </div>
+                        <div class="feature" role="listitem">
+                            <h3>Service client</h3>
+                            <p class="muted">Réponses rapides via WhatsApp / email selon vos habitudes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Produits -->
+        <section class="section" id="produits" aria-label="Produits">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Nos produits</h2>
+                    <p class="muted">Quelques best-sellers pour démarrer. Demandez une recommandation si vous hésitez.</p>
+                </div>
+
+                <div class="products-grid">
+                    <article class="product-card" data-product-id="elegance-noire" data-product-name="Élégance Noire" data-product-price="69.9">
+                        <img class="product-image" src="src/1.webp" alt="Parfum Élégance Noire" loading="lazy" />
+                        <div class="product-body">
+                            <h3>Élégance Noire</h3>
+                            <p class="muted">Notes boisées, musc, vanille.</p>
+                            <div class="product-row">
+                                <span class="price">69,90 DH</span>
+                                <button class="btn btn-small btn-primary" type="button" data-add-to-cart>Ajouter au panier</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-product-id="fleur-daube" data-product-name="Fleur d’Aube" data-product-price="79.9">
+                        <img class="product-image" src="src/2.webp" alt="Parfum Fleur d'Aube" loading="lazy" />
+                        <div class="product-body">
+                            <h3>Fleur d’Aube</h3>
+                            <p class="muted">Floral doux, jasmin, ambre.</p>
+                            <div class="product-row">
+                                <span class="price">79,90 DH</span>
+                                <button class="btn btn-small btn-primary" type="button" data-add-to-cart>Ajouter au panier</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-product-id="citrus-fresh" data-product-name="Citrus Fresh" data-product-price="64.9">
+                        <img class="product-image" src="src/3.webp" alt="Parfum Citrus Fresh" loading="lazy" />
+                        <div class="product-body">
+                            <h3>Citrus Fresh</h3>
+                            <p class="muted">Agrumes, gingembre, cèdre.</p>
+                            <div class="product-row">
+                                <span class="price">64,90 DH</span>
+                                <button class="btn btn-small btn-primary" type="button" data-add-to-cart>Ajouter au panier</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-product-id="oud-signature" data-product-name="Oud Signature" data-product-price="99.9">
+                        <img class="product-image" src="src/4.webp" alt="Parfum Oud Signature" loading="lazy" />
+                        <div class="product-body">
+                            <h3>Oud Signature</h3>
+                            <p class="muted">Oud, épices, cuir.</p>
+                            <div class="product-row">
+                                <span class="price">99,90 DH</span>
+                                <button class="btn btn-small btn-primary" type="button" data-add-to-cart>Ajouter au panier</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-product-id="rose-velours" data-product-name="Rose Velours" data-product-price="74.9">
+                        <img class="product-image" src="src/5.webp" alt="Parfum Rose Velours" loading="lazy" />
+                        <div class="product-body">
+                            <h3>Rose Velours</h3>
+                            <p class="muted">Rose, poudre, tonka.</p>
+                            <div class="product-row">
+                                <span class="price">74,90 DH</span>
+                                <button class="btn btn-small btn-primary" type="button" data-add-to-cart>Ajouter au panier</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-product-id="bleu-intense" data-product-name="Bleu Intense" data-product-price="84.9">
+                        <img class="product-image" src="src/6.webp" alt="Parfum Bleu Intense" loading="lazy" />
+                        <div class="product-body">
+                            <h3>Bleu Intense</h3>
+                            <p class="muted">Aromatique, marine, patchouli.</p>
+                            <div class="product-row">
+                                <span class="price">84,90 DH</span>
+                                <button class="btn btn-small btn-primary" type="button" data-add-to-cart>Ajouter au panier</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="cart" data-cart aria-label="Panier">
+                    <div class="cart-head">
+                        <h3>Panier</h3>
+                        <p class="muted" data-cart-count>0 article</p>
+                    </div>
+
+                    <div class="cart-items" data-cart-items>
+                        <p class="muted" data-cart-empty>Votre panier est vide.</p>
+                    </div>
+
+                    <div class="cart-summary">
+                        <div class="summary-row">
+                            <span class="muted">Total</span>
+                            <strong class="cart-total" data-cart-total>0,00 DH</strong>
+                        </div>
+                        <div class="cart-actions">
+                            <button class="btn btn-ghost btn-small" type="button" data-cart-clear>Vider</button>
+                            <a class="btn btn-primary btn-small" href="#contact">Commander</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Contact -->
+        <section class="section" id="contact" aria-label="Contact">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Contact</h2>
+                    <p class="muted">Besoin d’un conseil, d’une commande, ou d’un devis ? Écrivez-nous.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <h3>Informations</h3>
+                        <p class="muted">Réponse sous 24h (jours ouvrés).</p>
+
+                        <dl class="contact-list">
+                            <div>
+                                <dt>Email</dt>
+                                <dd><a href="mailto:contact@parfum-karim.com">karimakn37@gmail.com</a></dd>
+                            </div>
+                            <div>
+                                <dt>Téléphone</dt>
+                                <dd><a href="tel:+212660023478">+212 6 60 02 34 78</a></dd>
+                            </div>
+                            <div>
+                                <dt>Adresse</dt>
+                                <dd class="muted">Casablanca, Maroc</dd>
+                            </div>
+                        </dl>
+                    </div>
+
+                    <form class="contact-form" data-contact-form>
+                        <div class="field">
+                            <label for="name">Nom</label>
+                            <input id="name" name="name" type="text" autocomplete="name" placeholder="Votre nom" required />
+                        </div>
+
+                        <div class="field">
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email" autocomplete="email" placeholder="karimakn37@gmail.com" required />
+                        </div>
+
+                        <div class="field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Dites-nous le type de parfum que vous cherchez…" required></textarea>
+                        </div>
+
+                        <button class="btn btn-primary" type="submit">Envoyer</button>
+                        <p class="form-status" data-form-status aria-live="polite"></p>
+                    </form>
+                </div>
+
+                <footer class="site-footer">
+                    <p class="muted">© <span data-year></span> Parfum Karim. Tous droits réservés.</p>
+                </footer>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
